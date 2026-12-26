@@ -1,0 +1,10 @@
+bin/
+out/
+*.class
+*.jar
+.metadata/
+.idea/
+*.iml
+.env
+.DS_Store
+Thumbs.db
