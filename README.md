@@ -1,5 +1,10 @@
 # Supermarket OSGi Microservices
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![OSGi](https://img.shields.io/badge/OSGi-EF7B00?style=flat)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat&logo=eclipseide&logoColor=white)
+![Built in](https://img.shields.io/badge/built%20in-2022-lightgrey?style=flat)
+
 A console supermarket system split into independent OSGi services. Each section of the shop has a **producer** bundle that publishes a service and a **consumer** bundle that finds and uses it.
 
 ![Bakery order in the console](docs/bakery-order.png)
